@@ -24,6 +24,7 @@ The EPUB sources are organized like this:
 * `content/epub30-test-0350/`: Extended Descriptions (basic)
 * `content/epub30-test-0360/`: Math (basic)
 * `content/epub30-test-exp-01`: Reading History Navigation (experimental)
+* `content/epub30-test-exp-02`: Read Aloud, and screen reader / Read Aloud hand-off (experimental)
 
 ## To build EPUBs:
 

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="uid">com.github.epub-testsuite.epub30-test-exp-02-1.0.0</dc:identifier>
+    <dc:title>Experimental Accessibility Tests 02</dc:title>
+    <dc:description>Experimental accessibility tests for reading systems. The first tests are for read aloud: switching to the correct language voice, handling languages that are not supported, turning image alternative text on and off, and reading MathML expressions. Further tests check that the reading position is kept when switching between a screen reader and read aloud. Tests for other areas, such as non-visual reading and visual adjustments, may be added.</dc:description>
+    <!-- repeat creator element for all contributors -->
+    <dc:creator>DAISY Consortium</dc:creator>
+    <dc:language>en</dc:language>
+    <dc:subject>experimental-accessibility</dc:subject>
+    <dc:date>2026-12-14</dc:date>
+    <meta property="dcterms:modified">2026-12-15T00:00:00Z</meta>
+    <meta property="schema:accessibilitySummary">The publication contains structural navigation, alternative text for images and math expressed in MathML.</meta>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessMode">visual</meta>
+    <meta property="schema:accessModeSufficient">textual</meta>
+    <meta property="schema:accessibilityFeature">structuralNavigation</meta>
+    <meta property="schema:accessibilityFeature">alternativeText</meta>
+    <meta property="schema:accessibilityFeature">MathML</meta>
+    <meta property="schema:accessibilityHazard">noFlashingHazard</meta>
+    <meta property="schema:accessibilityHazard">noSoundHazard</meta>
+    <meta property="schema:accessibilityHazard">noMotionSimulationHazard</meta>
+    <meta property="schema:version">1.0.1</meta>
+  </metadata>
+  <manifest>
+    <!-- css -->
+    <item href="css/base.css" media-type="text/css" id="css"/>
+    <!-- cover -->
+    <item id="cover_jpg" properties="cover-image" href="images/cover.jpg" media-type="image/jpeg"/>
+    <item id="cover" href="xhtml/cover.xhtml" media-type="application/xhtml+xml"/>
+    <!-- images -->
+    <item href="images/mobydick.jpg" media-type="image/jpeg" id="moby"/>
+    <!-- frontmatter -->
+    <item href="xhtml/nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="xhtml/front.xhtml" id="front" media-type="application/xhtml+xml"/>
+    <!-- bodymatter -->
+    <!-- xhtml -->
+    <item href="xhtml/introduction.xhtml" id="introduction" media-type="application/xhtml+xml"/>
+    <!-- one content document per test area; add non-visual-reading-tests.xhtml, visual-adjustment-tests.xhtml etc. here -->
+    <item href="xhtml/read-aloud-tests.xhtml" id="read-aloud-tests" properties="mathml" media-type="application/xhtml+xml"/>
+    <item href="xhtml/screen-reader-read-aloud-tests.xhtml" id="screen-reader-read-aloud-tests" media-type="application/xhtml+xml"/>
+    <!-- supplemental content -->
+    <item href="xhtml/supplement.xhtml" id="supplement" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine>
+    <itemref idref="cover"/>
+    <itemref idref="front"/>
+    <!-- <itemref idref="nav" linear="no"/>-->
+    <itemref idref="introduction"/>
+    <itemref idref="read-aloud-tests"/>
+    <!-- add itemrefs for further test areas here -->
+    <itemref idref="screen-reader-read-aloud-tests"/>
+    <itemref idref="supplement"/>
+  </spine>
+</package>
