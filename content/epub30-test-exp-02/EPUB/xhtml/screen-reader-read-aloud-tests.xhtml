@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:epub="http://www.idpf.org/2007/ops">
+
+<head>
+  <meta charset="utf-8" />
+  <link href="../css/base.css" type="text/css" rel="stylesheet" />
+  <title>Screen Reader and Read Aloud Tests</title>
+</head>
+
+<body>
+  <h1>Screen Reader and Read Aloud Tests</h1>
+  <p>Some readers switch between a screen reader and the Read Aloud feature while reading the same publication. The tests below check that the reading position is kept when switching from one to the other. Both tests use a chapter from <i>Moby-Dick</i>, provided in the <a href="supplement.xhtml">Supplemental content</a>. For these tests, a screen reader must be running, and Read Aloud must be available in the reading system, web browser, a third-party tool, or via an Operating System feature.</p>
+
+  <section id="Exp02-0050" class="test">
+    <h2><span class="test-id">Exp02-0050</span> <span class="test-title">Read Aloud starts from the screen reader position</span></h2>
+    <p class="desc">When a reader moves through the text with a screen reader and then starts Read Aloud, Read Aloud should begin from the place the screen reader reached.</p>
+    <div class="steps">
+      <ol>
+        <li>With the screen reader running, navigate to anywhere in the <a href="supplement.xhtml">Supplemental content</a>.</li>
+        <li>Using the screen reader, read some of the story, then stop the screen reader. Note the sentence where it stopped.</li>
+        <li>Start Read Aloud.</li>
+      </ol>
+    </div>
+    <p class="eval">The test passes if Read Aloud starts reading from the same sentence as where the screen reader was stopped. Indicate Pass or Fail, and note in the comments where Read Aloud started if it was elsewhere.</p>
+  </section>
+
+  <section id="Exp02-0060" class="test">
+    <h2><span class="test-id">Exp02-0060</span> <span class="test-title">The screen reader continues from the Read Aloud position</span></h2>
+    <p class="desc">When a reader listens with Read Aloud and then stops it to continue with a screen reader, the screen reader should continue from the place Read Aloud reached.</p>
+    <div class="steps">
+      <ol>
+        <li>With the screen reader running, navigate to anywhere in the <a href="supplement.xhtml">Supplemental content</a> and start Read Aloud.</li>
+        <li>After listening to some of the story, stop or pause Read Aloud. Note the sentence where it stopped.</li>
+        <li>Continue reading with the screen reader.</li>
+      </ol>
+    </div>
+    <p class="eval">The test passes if the screen reader position is within the same sentence as where Read Aloud stopped. Indicate Pass or Fail, and note in the comments where the screen reader continued if it was elsewhere.</p>
+  </section>
+</body>
+
+</html>

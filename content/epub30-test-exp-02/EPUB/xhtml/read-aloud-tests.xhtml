@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:epub="http://www.idpf.org/2007/ops">
+
+<head>
+  <meta charset="utf-8" />
+  <link href="../css/base.css" type="text/css" rel="stylesheet" />
+  <title>Read Aloud Tests</title>
+</head>
+
+<body>
+  <h1>Read Aloud Tests</h1>
+  <p>The tests given below can be conducted using a Read Aloud feature offered within the reading system, web browser, a third-party tool, or via an Operating System feature. Do not perform these reading tests using a screen reader designed for blind users.</p>
+
+  <section id="Exp02-0010" class="test">
+    <h2><span class="test-id">Exp02-0010</span> <span class="test-title">Text is read in the correct language when the language is supported</span></h2>
+    <p class="desc">Read Aloud should announce text using a voice for the language that is marked up in the content. The sample below contains English, German, French, Italian, Chinese, Hindi and Russian, and each phrase is marked with its language.</p>
+    <div class="steps">
+      <ol>
+        <li>Before you start, check which text-to-speech voices are available in your reading system. Make sure a voice is supported for each language you will evaluate. If a language is not supported, leave it out of this test and use it for test Exp02-0020.</li>
+        <li>Start Read Aloud at the heading "Language Test: Supported Languages" and listen to the phrases.</li>
+      </ol>
+    </div>
+    <p class="eval">The test passes if each phrase in a supported language is read with a voice for that language, and reading returns to an English voice afterwards. The test fails if a phrase is read with a voice for another language, or is skipped. Indicate Pass or Fail, and note in the comments the languages you evaluated.</p>
+    <h3>Language Test: Supported Languages</h3>
+    <p>In English, "Good morning my darling."<br />In German, <span xml:lang="de" lang="de">"Guten Morgen, mein Liebling."</span><br />In French, <span xml:lang="fr" lang="fr">"Bonjour ma chérie."</span><br />In Italian, <span xml:lang="it" lang="it">"Buongiorno amore mio."</span><br />In Chinese, <span xml:lang="zh-Hans" lang="zh-Hans">"早上好，亲爱的。"</span><br />In Hindi, <span xml:lang="hi" lang="hi">"सुप्रभात, मेरे प्रिय।"</span><br />In Russian, <span xml:lang="ru" lang="ru">"Доброе утро, моя дорогая."</span></p>
+    <p>End of language testing.</p>
+  </section>
+
+  <section id="Exp02-0020" class="test">
+    <h2><span class="test-id">Exp02-0020</span> <span class="test-title">Handling of text in a language that is not supported</span></h2>
+    <p class="desc">This test checks what Read Aloud does when it reaches text in a language for which no voice is supported in the reading system. The sample below contains the same phrases as test Exp02-0010.</p>
+    <div class="steps">
+      <ol>
+        <li>Before you start, check which text-to-speech voices are available in your reading system. Choose at least one language from the sample for which no voice is supported. If voices are supported for every language in the sample, remove or disable one of them if your device allows it, and say in the comments what you did.</li>
+        <li>Start Read Aloud at the heading "Language Test: Unsupported Language" and listen to the phrases, paying attention to the language that is not supported.</li>
+      </ol>
+    </div>
+    <p class="eval">The test fails if the text in the unsupported language is skipped, or if it is simply read using a voice for the wrong language, such as the English voice. The test passes if the reading system handles the text in another way that informs the user, for example by announcing that a voice for that language is not available or by offering to install one. Indicate Pass or Fail, and describe in the comments what you heard and which language was not supported.</p>
+    <h3>Language Test: Unsupported Language</h3>
+    <p>In English, "Good morning my darling."<br />In German, <span xml:lang="de" lang="de">"Guten Morgen, mein Liebling."</span><br />In French, <span xml:lang="fr" lang="fr">"Bonjour ma chérie."</span><br />In Italian, <span xml:lang="it" lang="it">"Buongiorno amore mio."</span><br />In Chinese, <span xml:lang="zh-Hans" lang="zh-Hans">"早上好，亲爱的。"</span><br />In Hindi, <span xml:lang="hi" lang="hi">"सुप्रभात, मेरे प्रिय।"</span><br />In Russian, <span xml:lang="ru" lang="ru">"Доброе утро, моя дорогая."</span></p>
+    <p>End of language testing.</p>
+  </section>
+
+  <section id="Exp02-0030" class="test">
+    <h2><span class="test-id">Exp02-0030</span> <span class="test-title">Image alternative text can be read or skipped</span></h2>
+    <p class="desc">Some readers want to hear the alternative text of images, and others prefer to listen without it. Read Aloud should support both ways of reading. The image below has the alternative text "Moby Dick with a sailor in his mouth and several with harpoons hanging on him and their ship in the background"</p>
+    <div class="steps">
+      <ol>
+        <li>Start Read Aloud at the paragraph "Text before the image" and listen until the paragraph "Text after the image". Check whether the alternative text is announced.</li>
+        <li>Look for a setting in the reading system that turns the reading of alternative text on or off, and change it.</li>
+        <li>Start Read Aloud again at the paragraph "Text before the image" and listen until the paragraph "Text after the image". Check whether the alternative text is announced.</li>
+      </ol>
+    </div>
+    <p class="eval">The test passes only if BOTH of these are possible: the alternative text of the image is announced by Read Aloud, and the user can listen to the same passage without the alternative text being announced. The test fails if only one of these is possible. Indicate Pass or Fail, and note in the comments the name of the setting you used.</p>
+    <p>Text before the image.</p>
+    <p><img src="../images/mobydick.jpg" id="img267" alt="Moby Dick with a sailor in his mouth and several with harpoons hanging on him and their ship in the background" /></p>
+    <p>Text after the image.</p>
+  </section>
+
+  <section id="Exp02-0040" class="test">
+    <h2><span class="test-id">Exp02-0040</span> <span class="test-title">MathML expressions are read correctly</span></h2>
+    <p class="desc">The display (block) and inline math expressions below are in the MathML format. This test is to determine that the read aloud feature announces the math expressions correctly. A correct reading of the display expression (the standard deviation formula) should sound something like: "sigma equals the square root of the fraction whose numerator is the sum from i equals 1 to N of, open parenthesis, x sub i minus x bar, close parenthesis, squared; and whose denominator is N." A correct reading of the inline expression (the golden ratio) should sound like: "phi equals the fraction whose numerator is 1 plus the square root of 5, and whose denominator is 2."</p>
+    <p class="eval">Check that the read aloud announces both the display and the inline expression correctly. The test fails if the math is ignored, if the structure is not conveyed (for example, the square root containing the summation in the standard deviation formula is not identified), or if only the raw symbol names are read without mathematical context. Indicate Pass or Fail.</p>
+    <p>Also note in the comments whether the reading system offers any options for personalising how math is announced, such as the verbosity of the speech, or the reading speed of math relative to other content.</p>
+    <h3>MathML Display Test</h3>
+    <p>The display math expression (the standard deviation formula) appears between the following two lines.</p>
+    <hr />
+    <p>Text before display math.</p>
+    <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+      <mrow>
+        <mi>σ</mi>
+        <mo>=</mo>
+        <msqrt>
+          <mfrac>
+            <mrow>
+              <munderover>
+                <mo>∑</mo>
+                <mrow>
+                  <mi>i</mi>
+                  <mo>=</mo>
+                  <mn>1</mn>
+                </mrow>
+                <mi>N</mi>
+              </munderover>
+              <msup>
+                <mrow>
+                  <mo stretchy="false">(</mo>
+                  <msub>
+                    <mi>x</mi>
+                    <mi>i</mi>
+                  </msub>
+                  <mo>−</mo>
+                  <mover>
+                    <mi>x</mi>
+                    <mo>¯</mo>
+                  </mover>
+                  <mo stretchy="false">)</mo>
+                </mrow>
+                <mn>2</mn>
+              </msup>
+            </mrow>
+            <mi>N</mi>
+          </mfrac>
+        </msqrt>
+      </mrow>
+    </math>
+    <p>Text after display math.</p>
+    <hr />
+    <h3>MathML Inline Test</h3>
+    <p>The inline math expression (the golden ratio) appears in the paragraph between the following two lines.</p>
+    <hr />
+    <p>Text before inline math. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline">
+        <mrow>
+          <mi>φ</mi>
+          <mo>=</mo>
+          <mfrac>
+            <mrow>
+              <mn>1</mn>
+              <mo>+</mo>
+              <msqrt>
+                <mn>5</mn>
+              </msqrt>
+            </mrow>
+            <mn>2</mn>
+          </mfrac>
+        </mrow>
+      </math> Text after inline math.</p>
+    <hr />
+    <p>Please describe your reading experience in the comments.</p>
+  </section>
+</body>
+
+</html>
